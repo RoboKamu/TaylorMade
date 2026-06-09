@@ -134,11 +134,6 @@ The MCU and RPi is placed on a small prototype board, connected with pin headers
   </tr>
 </table>
 
-
-### Responsible
-
-3D model made by collaborator: Adam Younes
-
 # Acknoledgements
 
 This project was made possible with the collaboration of Professor Nathaniel Taylor, supervising the usage of AC mains and providing support and ideas. 
@@ -155,8 +150,8 @@ This is a compressed demo. First, the user turn on 4 device. Then, the user anal
 
 This was a collaborative course project. The roles below indicate **primary areas of responsibility**; all contributors participated in design discussions, reviews, and problem-solving.
 
-- RoboKamu (Karzan M.) – Firmware, data analysis, SPI & ISR logic
+- RoboKamu (Karzan M.) – Firmware, data analysis, SPI & ISR logic on RPi
 - Pavel1a – RPi integration, UI logic, GPIO & Flask backend
 - Krille04 – Frontend templates (HTML, CSS, JS)
-- Adam Younes – Data logging, 3D design
+- Adam Younes – Data logging & analysis, 3D design
 - Skuttispower – Hardware schematic and PCB design
