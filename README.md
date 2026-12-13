@@ -142,9 +142,9 @@ Link to professor public profile page: [here](https://www.kth.se/profile/taylor/
 
 # Showcase
 
-https://github.com/user-attachments/assets/2e78821d-a607-4e2f-887a-9635c300f699
+**[Watch the Demo Video on YouTube](https://youtu.be/B2agKZ1ZqPI?si=5G7C1merIYpKL_tw)**
 
-This is a compressed demo. First, the user turn on 4 device. Then, the user analyzes the graphs showing voltage, active/reactive/apparent power as well as power factor on the site. Lastly, the user turn off all devices and show all of the power graphs going towards zero. Left side of monitor show a debug terminal displaying the measured power values in clear numbers.  
+First, the user turn on 4 device. Then, the user analyzes the graphs showing voltage, active/reactive/apparent power as well as power factor on the site. Lastly, the user turn off all devices and show all of the power graphs going towards zero. Left side of monitor show a debug terminal displaying the measured power values in clear numbers.  
 
 ## Contributors
 
